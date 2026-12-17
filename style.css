@@ -1,0 +1,214 @@
+html{
+
+    scroll-behavior: smooth;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://googleapis.com'); /*importa tipos de letras do google*/
+
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f9;
+    color: #333333;
+}
+
+ /*Vamos para as configuraçoes especificas de cada item do nosso html*/
+ .topo {
+    background-color: #1e1e2f;
+    color: orangered;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    position: sticky; /*Da poder de "adesivo" a barra grudar na tela ao rolar*/
+    top: 0; /*Gruda bem no topo da tela(distancia zero)*/
+ }
+ 
+ .menu a {
+    color: whitesmoke;
+    text-decoration: none; /*Apaga o sublinhado do texto*/
+    margin-left: 20px;
+    font-weight: bold; /*Deixa as letras em negrito*/
+ }
+/*o :hover criar um efeito de sua escolha no elemento em que o mouse passar*/
+ .menu a:hover {
+    color: orange;
+ }
+
+ /*Vamos modificar a caixa principal "Container" e suas seçoes*/
+
+ .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+ }
+
+ .secao-loja{
+    margin-bottom: 50px; /*Deixa um espaço abaixo de cada seção*/
+    scroll-margin-top: 80px; /*Faz o pulo do link parar antes do nosse header*/
+ }
+
+ .secao-loja h2 {
+    margin-bottom: 20px; /*Afasta o titulo dos itens da seção*/
+    border-left: 5px solid #191928; /*Desenha um risco grosso a esquerda do titulo*/
+    padding-left: 10px; /*Afasta as letras do titulo do risco*/
+ }
+
+ /*vamos estilizar em grade a nossa div colocando em 3x2 coluna x linha*/
+ .grade-produto {
+    display: grid; /*Liga o modo grade ao inves de somente coluna flex*/
+    grid-template-columns: 1fr 1fr 1fr; /*Divide em 3 colunas iguais*/
+    gap: 20px; /*Cria um espaço entre cada coluna e linha*/
+ }
+
+ /*vamos  estilizar agora os produtos colocando eles em cards dentro da nossa plataforma*/
+ .card {
+   background-color: rgba(131, 131, 61, 0.575);
+   padding: 15px; /*Espaço interno entre a borda e o conteúdo*/
+   border-radius: 8px; /*Arredonda as quinas*/
+   text-align: center; /*Centraliza o texto*/
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.757); /*Desenha um sombreado suave atras do card*/
+ }
+ .card img {
+   width: 50%; /*Faz a foto ocupar toda a largura do cartão*/
+   height: 200px; /*Trava a altura da foto em 200px*/
+   object-fit: cover; /*Recorta as sobras da foto para não ficar esticada*/
+   border-radius: 6px;
+   margin-bottom: 10px; /*Da um folego na parte de baixo da foto*/
+ }
+ .card h3 {
+   font-size: 1.1rem; /*Deixa a letra um pouco maior que o tamanho padrão correspondente que no caso é o h3*/
+   margin-bottom: 6px; /*Alivio na parte de baixo do texto*/
+ }
+
+ .preco {
+   font-size: 1.2rem;
+   font-weight: bold;
+   color: #f3adad;
+   margin-bottom: 12px;
+ }
+
+ .btn-comprar{
+   display: inline-block; /*Faz o link ganhar altura e largura como uma caixa*/
+   background-color: #1e1e2f;
+   color: #f3adad;
+   text-decoration: none; /*Tira o sublinhado do link*/
+   padding: 10px 20px;
+   border-radius: 5px;
+   font-size: 0.9rem; /*90% do tamanho padrão da letra*/
+ }
+ .btn-comprar:hover {
+   cursor: all-scroll; /*muda o ponteiro do mouse para uma maozinha ao passar por cima*/
+   background-color: #00d4ff
+ }
+
+ .btn-comprar2{
+   display: inline-block; /*Faz o link ganhar altura e largura como uma caixa*/
+   background-color: #1e1e2f;
+   color: #3a30f8;
+   text-decoration: none; /*Tira o sublinhado do link*/
+   padding: 10px 20px;
+   border-radius: 5px;
+   font-size: 0.9rem; /*90% do tamanho padrão da letra*/
+ }
+
+ .preco2 {
+   font-size: 1.2rem;
+   font-weight: bold;
+   color: #3a30f8;
+   margin-bottom: 12px;
+ }
+
+ .btn-comprar2:hover {
+   cursor: all-scroll; /*muda o ponteiro do mouse para uma maozinha ao passar por cima*/
+   background-color: rgb(120, 120, 255)
+ }
+
+ .btn-comprar3{
+   display: inline-block; /*Faz o link ganhar altura e largura como uma caixa*/
+   background-color: #1e1e2f;
+   color: green;
+   text-decoration: none; /*Tira o sublinhado do link*/
+   padding: 10px 20px;
+   border-radius: 5px;
+   font-size: 0.9rem; /*90% do tamanho padrão da letra*/
+ }
+
+ .preco3 {
+   font-size: 1.2rem;
+   font-weight: bold;
+   color: green;
+   margin-bottom: 12px;
+ }
+
+ .btn-comprar3:hover {
+   cursor: all-scroll; /*muda o ponteiro do mouse para um simbolo ao passar por cima*/
+   background-color: #3a30f8
+ }
+
+  .btn-comprar4{
+   display: inline-block; /*Faz o link ganhar altura e largura como uma caixa*/
+   background-color: greenyellow;
+   color: rgb(139, 69, 19);
+   text-decoration: none; /*Tira o sublinhado do link*/
+   padding: 10px 20px;
+   border-radius: 5px;
+   font-size: 0.9rem; /*90% do tamanho padrão da letra*/
+ }
+
+ .preco4 {
+   font-size: 1.2rem;
+   font-weight: bold;
+   color: rgb(139, 69, 19);
+   margin-bottom: 12px;
+ }
+
+ .btn-comprar4:hover {
+   cursor: all-scroll; /*muda o ponteiro do mouse para uma maozinha ao passar por cima*/
+   background-color: #ffff00;
+ }
+
+ @media (max-width: 768px) {
+  .grade-produto {
+    grid-template-columns: 1fr 1fr; /* Muda de 3 para 2 colunas */
+    gap: 15px;
+  }
+
+  .topo {
+    flex-direction: column; /* Coloca a logo em cima e o menu embaixo */
+    align-items: center;
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .menu {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os links quebrem linha se não couberem */
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .menu a {
+    margin-left: 0 8px; /* Remove a margem fixa da esquerda para centralizar direito */
+  }
+  
+  .secao-loja {
+    scroll-margin-top: 175px; /* Aumenta o recuo pois o topo ficou mais alto */
+  }
+}
+
+/* Para telas pequenas (Celulares - até 480px) */
+@media (max-width: 480px) {
+  .grade-produto {
+    grid-template-columns: 1fr; /* Deixa 1 produto por linha (bem grande e legível) */
+  }
+
+  .card img {
+    width: 80%; /* Aumenta a largura da foto no celular para dar destaque */
+    height: 250px;
+  }
+}
